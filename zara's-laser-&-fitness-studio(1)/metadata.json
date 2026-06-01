@@ -1,0 +1,6 @@
+{
+  "name": "Zara's Laser & Fitness Studio",
+  "description": "Premium beauty, laser, slimming, skincare, and fitness destination in Larkana, Pakistan, offering advanced treatments, personalized fitness, and AI-powered beauty advisors.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
